@@ -43,8 +43,8 @@ nav {
   /* background-color: transparent; */
   background-color: rgb(232, 232, 236);
   margin: 2%;
-  padding: 2%;
-  opacity: 80%;
+  padding: 1.5%;
+  opacity: 50%;
   cursor: pointer;
   float: left;
   flex-direction: row;
@@ -53,6 +53,7 @@ nav {
 .nav-btn-sc:hover {
   opacity: 100%;
   cursor: pointer;
+  box-shadow: 2px 2px 5px black;
 }
 .nav-btn {
   width: 1%;
@@ -90,7 +91,7 @@ nav {
   display: block;
 }
 .tech-stack-section {
-  width: 95%;
+  width: 100%;
   display: flex;
   flex-wrap: wrap;
   gap: 12px;
@@ -197,6 +198,8 @@ nav {
 /* Text */
 .nav-btn-txt {
   width: 2%;
+  margin-left: 0.5%;
+  margin-top: 0.5%;
 }
 .big-text-name {
   text-align: center;

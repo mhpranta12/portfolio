@@ -36,11 +36,12 @@ nav {
 }
 /* Sections */
 .nav-btn-sc {
-  width: 80%;
+  width: 100%;
   align-items: left;
   align-content: left;
   text-align: left;
-  background-color: transparent;
+  /* background-color: transparent; */
+  background-color: rgb(232, 232, 236);
   margin: 2%;
   padding: 2%;
   opacity: 80%;
@@ -211,15 +212,17 @@ nav {
 .marquee {
   color: blue;
   font-size: medium;
-  font-family: "Lucida Sans", "Lucida Sans Regular", "Lucida Grande",
+  font-family:
+    "Lucida Sans", "Lucida Sans Regular", "Lucida Grande",
     "Lucida Sans Unicode", Geneva, Verdana, sans-serif;
 }
 /* Paragraph  */
 .about-p {
   width: 1300px;
   align-items: justify;
-  font-family: "Trebuchet MS", "Lucida Sans Unicode", "Lucida Grande",
-    "Lucida Sans", Arial, sans-serif;
+  font-family:
+    "Trebuchet MS", "Lucida Sans Unicode", "Lucida Grande", "Lucida Sans",
+    Arial, sans-serif;
   font-size: medium;
 }
 /*Job Experiences*/
